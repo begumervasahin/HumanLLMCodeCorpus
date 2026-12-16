@@ -1,7 +1,7 @@
 # HumanLLMCodeCorpus — Experiments, Results and Data
 
 Code, data and results for the paper **"Comparing Human and LLMs Programming Styles: Insights from the Novel
-HumanLLMCodeCorpus Dataset"** (IEEE Access, revised version).
+HumanLLMCodeCorpus Dataset"**.
 
 The corpus contains human-written Python scripts collected from GitHub (pre-2019) and, for every script, five
 versions rewritten by **GPT-3.5** and **GPT-4o** with five prompting strategies (**V1–V5**). Each script and its versions
