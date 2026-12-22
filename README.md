@@ -203,11 +203,11 @@ Every value can be traced back to the `results.json` of the corresponding run in
   before training, and comment-based style metrics are not compared between human and LLM code.
 * Subdataset 11 has only V4 and V5, and its human-written AST graphs were regenerated (see *Data* above).
 
-Citation
+## Citation
 
 If you use the HumanLLMCodeCorpus dataset, code, or experimental results in your research, please cite our paper as follows:
 
-B. Erva Şahin, M. G. Çoban, M. Açikgöz, M. K. Pehlivanoğlu, F. Göz and O. Gök, "Comparing Human and LLMs Programming Styles: Insights From the Novel HumanLLMCodeCorpus Dataset," in IEEE Access, vol. 14, pp. 192509–192523, 2026, doi: 10.1109/ACCESS.2026.3753455.
+**B. Erva Şahin, M. G. Çoban, M. Açikgöz, M. K. Pehlivanoğlu, F. Göz and O. Gök**, "Comparing Human and LLMs Programming Styles: Insights From the Novel HumanLLMCodeCorpus Dataset," in *IEEE Access*, **vol. 14**, **pp. 192509–192523**, 2026, doi: [10.1109/ACCESS.2026.3753455](https://doi.org/10.1109/ACCESS.2026.3753455).
 
-Paper: IEEE Xplore – Comparing Human and LLMs Programming Styles https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11793612
+**Paper:** [IEEE Xplore – Comparing Human and LLMs Programming Styles](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11793612)
 
